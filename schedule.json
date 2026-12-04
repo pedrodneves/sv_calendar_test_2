@@ -1,125 +1,5 @@
 [
   {
-    "title": "DevNet upgrades to Splice 0.11.1",
-    "start": "2027-01-11",
-    "end": "2027-01-11",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "TestNet upgrades to Splice 0.11.0",
-    "start": "2027-01-11",
-    "end": "2027-01-11",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "DevNet upgrades to Splice 0.11.2",
-    "start": "2027-01-18",
-    "end": "2027-01-18",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "TestNet upgrades to Splice 0.11.1",
-    "start": "2027-01-18",
-    "end": "2027-01-18",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "MainNet upgrades to Splice 0.11.0",
-    "start": "2027-01-18",
-    "end": "2027-01-18",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "DevNet New Daml models introduced by Splice 0.11.x take effect",
-    "start": "2027-01-18",
-    "end": "2027-01-18",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Splice Daml Model Effectivity",
-    "category": "general"
-  },
-  {
-    "title": "DevNet Topology Freeze (0.11 Required) (January 2027)",
-    "start": "2027-01-19",
-    "end": "2027-01-19",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Protocol Upgrades (LSU)",
-    "category": "general"
-  },
-  {
-    "title": "DevNet LSU (0.11 Required) (January 2026)",
-    "start": "2027-01-20",
-    "end": "2027-01-20",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Protocol Upgrades (LSU)",
-    "category": "general"
-  },
-  {
-    "title": "DevNet upgrades to Splice 0.11.3",
-    "start": "2027-01-25",
-    "end": "2027-01-25",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "TestNet upgrades to Splice 0.11.2",
-    "start": "2027-01-25",
-    "end": "2027-01-25",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "MainNet upgrades to Splice 0.11.1",
-    "start": "2027-01-25",
-    "end": "2027-01-25",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "TestNet New Daml models introduced by Splice 0.11.x take effect",
-    "start": "2027-01-25",
-    "end": "2027-01-25",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Splice Daml Model Effectivity",
-    "category": "general"
-  },
-  {
     "title": "DevNet Breaking Config Changes (0.11 Required)",
     "start": "2027-01-26",
     "end": "2027-01-26",
@@ -127,26 +7,6 @@
     "status": "To Be Confirmed",
     "network": "DevNet",
     "type": "Other Network Configuration Change",
-    "category": "general"
-  },
-  {
-    "title": "TestNet Topology Freeze (0.11 Required) (January 2027)",
-    "start": "2027-01-26",
-    "end": "2027-01-26",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Protocol Upgrades (LSU)",
-    "category": "general"
-  },
-  {
-    "title": "TestNet LSU (0.11 Required) (January 2027)",
-    "start": "2027-01-27",
-    "end": "2027-01-27",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Protocol Upgrades (LSU)",
     "category": "general"
   },
   {
@@ -160,36 +20,6 @@
     "category": "general"
   },
   {
-    "title": "TestNet upgrades to Splice 0.11.3",
-    "start": "2027-02-01",
-    "end": "2027-02-01",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "MainNet upgrades to Splice 0.11.2",
-    "start": "2027-02-01",
-    "end": "2027-02-01",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "MainNet New Daml models introduced by Splice 0.11.x take effect",
-    "start": "2027-02-01",
-    "end": "2027-02-01",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Splice Daml Model Effectivity",
-    "category": "general"
-  },
-  {
     "title": "TestNet Breaking Config Changes (0.11 Required)",
     "start": "2027-02-02",
     "end": "2027-02-02",
@@ -200,42 +30,12 @@
     "category": "general"
   },
   {
-    "title": "MainNet Topology Freeze (0.11)",
-    "start": "2027-02-05",
-    "end": "2027-02-05",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Protocol Upgrades (LSU)",
-    "category": "general"
-  },
-  {
-    "title": "MainNet LSU (0.11 Required) (February 2027)",
-    "start": "2027-02-06",
-    "end": "2027-02-06",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Protocol Upgrades (LSU)",
-    "category": "general"
-  },
-  {
     "title": "DevNet upgrades to Splice 0.12.1",
     "start": "2027-02-08",
     "end": "2027-02-08",
     "description": "",
     "status": "To Be Confirmed",
     "network": "DevNet",
-    "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "MainNet upgrades to Splice 0.11.3",
-    "start": "2027-02-08",
-    "end": "2027-02-08",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
     "type": "Weekly Upgrades",
     "category": "general"
   },
