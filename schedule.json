@@ -1,5 +1,135 @@
 [
   {
+    "title": "Cut Canton 3.7.7",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.10.6",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.10.6",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.10.6",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.11.0",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "DevNet: Topology Freeze (0.10.6 Required) (December 2026)",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet: Logical Synchronizer Upgrade on Splice (0.10.6 Required) (December 2026)",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "description": "Enables ML-DSA-65 Post Quantum Cryptography",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet: Topology Freeze (0.10.6 Required) (December 2026)",
+    "start": "2026-12-14",
+    "end": "2026-12-14",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.11.0",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet: Logical Synchronizer Upgrade (0.10.6 Required) (December 2026)",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "description": "Enables ML-DSA-65 Post Quantum Cryptography",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.10.6",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet: Topology Freeze (0.10.6 Required) (December 2026)",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet: Logical Synchronizer Upgrade (0.10.6 Required) (December 2026)",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "description": "Enables ML-DSA-65 Post Quantum Cryptography",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
     "title": "DevNet Breaking Config Changes (0.11 Required)",
     "start": "2027-01-26",
     "end": "2027-01-26",
