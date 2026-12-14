@@ -1,15 +1,5 @@
 [
   {
-    "title": "DevNet Breaking Config Changes (0.11 Required)",
-    "start": "2027-01-26",
-    "end": "2027-01-26",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "DevNet",
-    "type": "Other Network Configuration Change",
-    "category": "general"
-  },
-  {
     "title": "DevNet upgrades to Splice 0.12.0",
     "start": "2027-02-01",
     "end": "2027-02-01",
@@ -17,16 +7,6 @@
     "status": "To Be Confirmed",
     "network": "DevNet",
     "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "TestNet Breaking Config Changes (0.11 Required)",
-    "start": "2027-02-02",
-    "end": "2027-02-02",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "TestNet",
-    "type": "Other Network Configuration Change",
     "category": "general"
   },
   {
@@ -47,16 +27,6 @@
     "status": "To Be Confirmed",
     "network": "TestNet",
     "type": "Weekly Upgrades",
-    "category": "general"
-  },
-  {
-    "title": "MainNet Breaking Config Changes (0.11 Required)",
-    "start": "2027-02-09",
-    "end": "2027-02-09",
-    "description": "",
-    "status": "To Be Confirmed",
-    "network": "MainNet",
-    "type": "Other Network Configuration Change",
     "category": "general"
   },
   {
