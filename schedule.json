@@ -508,5 +508,1165 @@
     "network": "MainNet",
     "type": "Weekly Upgrades",
     "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.14.0",
+    "start": "2027-04-05",
+    "end": "2027-04-05",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.14.1",
+    "start": "2027-04-12",
+    "end": "2027-04-12",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.14.2",
+    "start": "2027-04-19",
+    "end": "2027-04-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.14.3",
+    "start": "2027-04-26",
+    "end": "2027-04-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet New Daml models introduced by Splice 0.14.x take effect",
+    "start": "2027-04-19",
+    "end": "2027-04-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "DevNet Topology Freeze (0.14 Required) (April 2027)",
+    "start": "2027-04-20",
+    "end": "2027-04-20",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet LSU (0.14 Required) (April 2027)",
+    "start": "2027-04-21",
+    "end": "2027-04-21",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet Breaking Config Changes (0.14 Required)",
+    "start": "2027-04-27",
+    "end": "2027-04-27",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.14.0",
+    "start": "2027-04-12",
+    "end": "2027-04-12",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.14.1",
+    "start": "2027-04-19",
+    "end": "2027-04-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.14.2",
+    "start": "2027-04-26",
+    "end": "2027-04-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.14.3",
+    "start": "2027-05-03",
+    "end": "2027-05-03",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet New Daml models introduced by Splice 0.14.x take effect",
+    "start": "2027-04-26",
+    "end": "2027-04-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "TestNet Topology Freeze (0.14 Required) (April 2027)",
+    "start": "2027-04-27",
+    "end": "2027-04-27",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet LSU (0.14 Required) (April 2027)",
+    "start": "2027-04-28",
+    "end": "2027-04-28",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet Breaking Config Changes (0.14 Required)",
+    "start": "2027-05-04",
+    "end": "2027-05-04",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.14.0",
+    "start": "2027-04-19",
+    "end": "2027-04-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.14.1",
+    "start": "2027-04-26",
+    "end": "2027-04-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.14.2",
+    "start": "2027-05-03",
+    "end": "2027-05-03",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.14.3",
+    "start": "2027-05-10",
+    "end": "2027-05-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet New Daml models introduced by Splice 0.14.x take effect",
+    "start": "2027-05-03",
+    "end": "2027-05-03",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "MainNet Topology Freeze (0.14)",
+    "start": "2027-05-07",
+    "end": "2027-05-07",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet LSU (0.14 Required) (May 2027)",
+    "start": "2027-05-08",
+    "end": "2027-05-08",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet Breaking Config Changes (0.14 Required)",
+    "start": "2027-05-11",
+    "end": "2027-05-11",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.14.0",
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.11.x & WG releases for Splice 0.14.0",
+    "start": "2027-03-31",
+    "end": "2027-03-31",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.14.1",
+    "start": "2027-04-08",
+    "end": "2027-04-08",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.11.x & WG releases for Splice 0.14.1",
+    "start": "2027-04-07",
+    "end": "2027-04-07",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.14.2",
+    "start": "2027-04-15",
+    "end": "2027-04-15",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.11.x & WG releases for Splice 0.14.2",
+    "start": "2027-04-14",
+    "end": "2027-04-14",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.14.3",
+    "start": "2027-04-22",
+    "end": "2027-04-22",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.11.x & WG releases for Splice 0.14.3",
+    "start": "2027-04-21",
+    "end": "2027-04-21",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Canton version for Splice 0.14.0 deployed to CILR",
+    "start": "2027-03-22",
+    "end": "2027-03-22",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "CILR Daml votes for Splice 0.14.x",
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "CILR LSU for Splice 0.14.0",
+    "start": "2027-03-29",
+    "end": "2027-03-29",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Splice Upgrades to new Canton minor release Line for Splice 0.14.0",
+    "start": "2027-03-17",
+    "end": "2027-03-17",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.11 release line for Splice 0.14.0",
+    "start": "2027-03-16",
+    "end": "2027-03-16",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.15.0",
+    "start": "2027-05-03",
+    "end": "2027-05-03",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.15.1",
+    "start": "2027-05-10",
+    "end": "2027-05-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.15.2",
+    "start": "2027-05-17",
+    "end": "2027-05-17",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.15.3",
+    "start": "2027-05-24",
+    "end": "2027-05-24",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.15.4",
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet New Daml models introduced by Splice 0.15.x take effect",
+    "start": "2027-05-17",
+    "end": "2027-05-17",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "DevNet Topology Freeze (0.15 Required) (May 2027)",
+    "start": "2027-05-18",
+    "end": "2027-05-18",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet LSU (0.15 Required) (May 2027)",
+    "start": "2027-05-19",
+    "end": "2027-05-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet Breaking Config Changes (0.15 Required)",
+    "start": "2027-05-25",
+    "end": "2027-05-25",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.15.0",
+    "start": "2027-05-10",
+    "end": "2027-05-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.15.1",
+    "start": "2027-05-17",
+    "end": "2027-05-17",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.15.2",
+    "start": "2027-05-24",
+    "end": "2027-05-24",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.15.3",
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.15.4",
+    "start": "2027-06-07",
+    "end": "2027-06-07",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet New Daml models introduced by Splice 0.15.x take effect",
+    "start": "2027-05-24",
+    "end": "2027-05-24",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "TestNet Topology Freeze (0.15 Required) (May 2027)",
+    "start": "2027-05-25",
+    "end": "2027-05-25",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet LSU (0.15 Required) (May 2027)",
+    "start": "2027-05-26",
+    "end": "2027-05-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet Breaking Config Changes (0.15 Required)",
+    "start": "2027-06-01",
+    "end": "2027-06-01",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.15.0",
+    "start": "2027-05-17",
+    "end": "2027-05-17",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.15.1",
+    "start": "2027-05-24",
+    "end": "2027-05-24",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.15.2",
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.15.3",
+    "start": "2027-06-07",
+    "end": "2027-06-07",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.15.4",
+    "start": "2027-06-14",
+    "end": "2027-06-14",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet New Daml models introduced by Splice 0.15.x take effect",
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "MainNet Topology Freeze (0.15)",
+    "start": "2027-06-04",
+    "end": "2027-06-04",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet LSU (0.15 Required) (June 2027)",
+    "start": "2027-06-05",
+    "end": "2027-06-05",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet Breaking Config Changes (0.15 Required)",
+    "start": "2027-06-08",
+    "end": "2027-06-08",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.15.0",
+    "start": "2027-04-29",
+    "end": "2027-04-29",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.12.x & WG releases for Splice 0.15.0",
+    "start": "2027-04-28",
+    "end": "2027-04-28",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.15.1",
+    "start": "2027-05-06",
+    "end": "2027-05-06",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.12.x & WG releases for Splice 0.15.1",
+    "start": "2027-05-05",
+    "end": "2027-05-05",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.15.2",
+    "start": "2027-05-13",
+    "end": "2027-05-13",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.12.x & WG releases for Splice 0.15.2",
+    "start": "2027-05-12",
+    "end": "2027-05-12",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.15.3",
+    "start": "2027-05-20",
+    "end": "2027-05-20",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.12.x & WG releases for Splice 0.15.3",
+    "start": "2027-05-19",
+    "end": "2027-05-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.15.4",
+    "start": "2027-05-27",
+    "end": "2027-05-27",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.12.x & WG releases for Splice 0.15.4",
+    "start": "2027-05-26",
+    "end": "2027-05-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Canton version for Splice 0.15.0 deployed to CILR",
+    "start": "2027-04-19",
+    "end": "2027-04-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "CILR Daml votes for Splice 0.15.x",
+    "start": "2027-04-29",
+    "end": "2027-04-29",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "CILR LSU for Splice 0.15.0",
+    "start": "2027-04-26",
+    "end": "2027-04-26",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Splice Upgrades to new Canton minor release Line for Splice 0.15.0",
+    "start": "2027-04-14",
+    "end": "2027-04-14",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.12 release line for Splice 0.15.0",
+    "start": "2027-04-13",
+    "end": "2027-04-13",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.16.0",
+    "start": "2027-06-07",
+    "end": "2027-06-07",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.16.1",
+    "start": "2027-06-14",
+    "end": "2027-06-14",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.16.2",
+    "start": "2027-06-21",
+    "end": "2027-06-21",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet upgrades to Splice 0.16.3",
+    "start": "2027-06-28",
+    "end": "2027-06-28",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "DevNet New Daml models introduced by Splice 0.16.x take effect",
+    "start": "2027-06-21",
+    "end": "2027-06-21",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "DevNet Topology Freeze (0.16 Required) (June 2027)",
+    "start": "2027-06-22",
+    "end": "2027-06-22",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet LSU (0.16 Required) (June 2027)",
+    "start": "2027-06-23",
+    "end": "2027-06-23",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "DevNet Breaking Config Changes (0.16 Required)",
+    "start": "2027-06-29",
+    "end": "2027-06-29",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "DevNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.16.0",
+    "start": "2027-06-14",
+    "end": "2027-06-14",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.16.1",
+    "start": "2027-06-21",
+    "end": "2027-06-21",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.16.2",
+    "start": "2027-06-28",
+    "end": "2027-06-28",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet upgrades to Splice 0.16.3",
+    "start": "2027-07-05",
+    "end": "2027-07-05",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "TestNet New Daml models introduced by Splice 0.16.x take effect",
+    "start": "2027-06-28",
+    "end": "2027-06-28",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "TestNet Topology Freeze (0.16 Required) (June 2027)",
+    "start": "2027-06-29",
+    "end": "2027-06-29",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet LSU (0.16 Required) (June 2027)",
+    "start": "2027-06-30",
+    "end": "2027-06-30",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "TestNet Breaking Config Changes (0.16 Required)",
+    "start": "2027-07-06",
+    "end": "2027-07-06",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "TestNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.16.0",
+    "start": "2027-06-21",
+    "end": "2027-06-21",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.16.1",
+    "start": "2027-06-28",
+    "end": "2027-06-28",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.16.2",
+    "start": "2027-07-05",
+    "end": "2027-07-05",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet upgrades to Splice 0.16.3",
+    "start": "2027-07-12",
+    "end": "2027-07-12",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general"
+  },
+  {
+    "title": "MainNet New Daml models introduced by Splice 0.16.x take effect",
+    "start": "2027-07-05",
+    "end": "2027-07-05",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general"
+  },
+  {
+    "title": "MainNet Topology Freeze (0.16)",
+    "start": "2027-07-09",
+    "end": "2027-07-09",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet LSU (0.16 Required) (July 2027)",
+    "start": "2027-07-10",
+    "end": "2027-07-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general"
+  },
+  {
+    "title": "MainNet Breaking Config Changes (0.16 Required)",
+    "start": "2027-07-13",
+    "end": "2027-07-13",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "MainNet",
+    "type": "Other Network Configuration Change",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.16.0",
+    "start": "2027-06-03",
+    "end": "2027-06-03",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.13.x & WG releases for Splice 0.16.0",
+    "start": "2027-06-02",
+    "end": "2027-06-02",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.16.1",
+    "start": "2027-06-10",
+    "end": "2027-06-10",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.13.x & WG releases for Splice 0.16.1",
+    "start": "2027-06-09",
+    "end": "2027-06-09",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.16.2",
+    "start": "2027-06-17",
+    "end": "2027-06-17",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.13.x & WG releases for Splice 0.16.2",
+    "start": "2027-06-16",
+    "end": "2027-06-16",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Splice 0.16.3",
+    "start": "2027-06-24",
+    "end": "2027-06-24",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.13.x & WG releases for Splice 0.16.3",
+    "start": "2027-06-23",
+    "end": "2027-06-23",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Canton version for Splice 0.16.0 deployed to CILR",
+    "start": "2027-05-24",
+    "end": "2027-05-24",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "CILR Daml votes for Splice 0.16.x",
+    "start": "2027-06-03",
+    "end": "2027-06-03",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "CILR LSU for Splice 0.16.0",
+    "start": "2027-05-31",
+    "end": "2027-05-31",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Splice Upgrades to new Canton minor release Line for Splice 0.16.0",
+    "start": "2027-05-19",
+    "end": "2027-05-19",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
+  },
+  {
+    "title": "Cut Canton 3.13 release line for Splice 0.16.0",
+    "start": "2027-05-18",
+    "end": "2027-05-18",
+    "description": "",
+    "status": "To Be Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general"
   }
 ]
